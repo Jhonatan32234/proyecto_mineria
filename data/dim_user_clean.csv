@@ -1,0 +1,501 @@
+user_id,country,user_tier
+1,México,Gratuito
+2,Chile,Premium TyCoin Pro
+3,Chile,Gratuito
+4,Argentina,Gratuito
+5,Argentina,Gratuito
+6,Perú,Premium TyCoin Pro
+7,México,Premium TyCoin Pro
+8,Chile,Gratuito
+9,Colombia,Gratuito
+10,México,Gratuito
+11,Argentina,Gratuito
+12,Perú,Premium TyCoin Pro
+13,Chile,Gratuito
+14,Chile,Gratuito
+15,Chile,Premium TyCoin Pro
+16,Chile,Gratuito
+17,Argentina,Gratuito
+18,México,Gratuito
+19,Perú,Gratuito
+20,Argentina,Gratuito
+21,Argentina,Gratuito
+22,Colombia,Gratuito
+23,México,Gratuito
+24,Perú,Gratuito
+25,Chile,Gratuito
+26,Chile,Gratuito
+27,Argentina,Gratuito
+28,Perú,Gratuito
+29,Argentina,Premium TyCoin Pro
+30,Argentina,Premium TyCoin Pro
+31,Argentina,Gratuito
+32,Colombia,Gratuito
+33,México,Gratuito
+34,Argentina,Gratuito
+35,Perú,Gratuito
+36,México,Gratuito
+37,Perú,Gratuito
+38,Perú,Gratuito
+39,Colombia,Gratuito
+40,Chile,Gratuito
+41,México,Premium TyCoin Pro
+42,Chile,Gratuito
+43,Chile,Premium TyCoin Pro
+44,Colombia,Gratuito
+45,México,Premium TyCoin Pro
+46,Perú,Premium TyCoin Pro
+47,Argentina,Premium TyCoin Pro
+48,Perú,Premium TyCoin Pro
+49,Chile,Premium TyCoin Pro
+50,Chile,Gratuito
+51,Chile,Premium TyCoin Pro
+52,México,Gratuito
+53,Colombia,Gratuito
+54,Argentina,Gratuito
+55,Argentina,Premium TyCoin Pro
+56,México,Gratuito
+57,Argentina,Gratuito
+58,México,Gratuito
+59,Chile,Gratuito
+60,Chile,Gratuito
+61,Perú,Gratuito
+62,Chile,Gratuito
+63,Colombia,Gratuito
+64,Perú,Gratuito
+65,Argentina,Gratuito
+66,Colombia,Gratuito
+67,Perú,Gratuito
+68,Colombia,Gratuito
+69,México,Gratuito
+70,Argentina,Premium TyCoin Pro
+71,Chile,Premium TyCoin Pro
+72,México,Gratuito
+73,Argentina,Gratuito
+74,México,Gratuito
+75,Chile,Premium TyCoin Pro
+76,Argentina,Gratuito
+77,Colombia,Premium TyCoin Pro
+78,Colombia,Gratuito
+79,Argentina,Gratuito
+80,Chile,Gratuito
+81,Perú,Premium TyCoin Pro
+82,Argentina,Gratuito
+83,México,Gratuito
+84,Perú,Premium TyCoin Pro
+85,Chile,Gratuito
+86,Chile,Gratuito
+87,México,Gratuito
+88,Colombia,Premium TyCoin Pro
+89,Chile,Gratuito
+90,Perú,Premium TyCoin Pro
+91,Argentina,Gratuito
+92,Perú,Premium TyCoin Pro
+93,Perú,Premium TyCoin Pro
+94,Colombia,Gratuito
+95,Perú,Premium TyCoin Pro
+96,Colombia,Premium TyCoin Pro
+97,Colombia,Premium TyCoin Pro
+98,Chile,Gratuito
+99,Chile,Gratuito
+100,México,Gratuito
+101,Perú,Gratuito
+102,México,Gratuito
+103,Perú,Gratuito
+104,México,Gratuito
+105,Chile,Gratuito
+106,Chile,Gratuito
+107,Chile,Premium TyCoin Pro
+108,Chile,Premium TyCoin Pro
+109,Argentina,Gratuito
+110,Chile,Gratuito
+111,Colombia,Premium TyCoin Pro
+112,Chile,Gratuito
+113,Argentina,Gratuito
+114,Argentina,Gratuito
+115,Argentina,Gratuito
+116,Argentina,Gratuito
+117,México,Premium TyCoin Pro
+118,México,Gratuito
+119,Colombia,Gratuito
+120,México,Premium TyCoin Pro
+121,Argentina,Premium TyCoin Pro
+122,Chile,Gratuito
+123,Chile,Gratuito
+124,Argentina,Gratuito
+125,Perú,Gratuito
+126,Argentina,Gratuito
+127,México,Premium TyCoin Pro
+128,Chile,Gratuito
+129,Argentina,Gratuito
+130,Chile,Premium TyCoin Pro
+131,Argentina,Gratuito
+132,Argentina,Premium TyCoin Pro
+133,México,Premium TyCoin Pro
+134,Argentina,Gratuito
+135,Chile,Gratuito
+136,Colombia,Premium TyCoin Pro
+137,Chile,Premium TyCoin Pro
+138,México,Premium TyCoin Pro
+139,Colombia,Gratuito
+140,Argentina,Premium TyCoin Pro
+141,Perú,Gratuito
+142,Colombia,Gratuito
+143,Colombia,Gratuito
+144,Argentina,Gratuito
+145,Perú,Gratuito
+146,Perú,Gratuito
+147,México,Premium TyCoin Pro
+148,Colombia,Gratuito
+149,Perú,Gratuito
+150,México,Gratuito
+151,Perú,Gratuito
+152,Colombia,Premium TyCoin Pro
+153,Perú,Premium TyCoin Pro
+154,Colombia,Gratuito
+155,Argentina,Premium TyCoin Pro
+156,Chile,Premium TyCoin Pro
+157,México,Gratuito
+158,Argentina,Premium TyCoin Pro
+159,Argentina,Gratuito
+160,Chile,Premium TyCoin Pro
+161,Perú,Gratuito
+162,Chile,Gratuito
+163,Argentina,Gratuito
+164,Argentina,Premium TyCoin Pro
+165,Argentina,Gratuito
+166,Perú,Gratuito
+167,Colombia,Gratuito
+168,México,Premium TyCoin Pro
+169,Colombia,Gratuito
+170,México,Premium TyCoin Pro
+171,México,Gratuito
+172,México,Gratuito
+173,Chile,Gratuito
+174,Chile,Gratuito
+175,Chile,Gratuito
+176,Argentina,Premium TyCoin Pro
+177,Chile,Gratuito
+178,México,Premium TyCoin Pro
+179,Perú,Gratuito
+180,Argentina,Premium TyCoin Pro
+181,Perú,Premium TyCoin Pro
+182,México,Premium TyCoin Pro
+183,Argentina,Gratuito
+184,Chile,Premium TyCoin Pro
+185,Argentina,Gratuito
+186,Argentina,Gratuito
+187,México,Gratuito
+188,Colombia,Gratuito
+189,Colombia,Premium TyCoin Pro
+190,Colombia,Gratuito
+191,Chile,Premium TyCoin Pro
+192,Chile,Gratuito
+193,Chile,Premium TyCoin Pro
+194,Colombia,Gratuito
+195,Perú,Gratuito
+196,México,Premium TyCoin Pro
+197,Colombia,Premium TyCoin Pro
+198,México,Gratuito
+199,Colombia,Gratuito
+200,Perú,Gratuito
+201,Colombia,Gratuito
+202,Perú,Premium TyCoin Pro
+203,Argentina,Premium TyCoin Pro
+204,Chile,Gratuito
+205,Argentina,Gratuito
+206,Colombia,Gratuito
+207,Chile,Premium TyCoin Pro
+208,Perú,Gratuito
+209,Colombia,Premium TyCoin Pro
+210,Chile,Gratuito
+211,Colombia,Gratuito
+212,Chile,Gratuito
+213,Chile,Premium TyCoin Pro
+214,Argentina,Gratuito
+215,Chile,Gratuito
+216,Colombia,Gratuito
+217,México,Gratuito
+218,México,Premium TyCoin Pro
+219,Argentina,Gratuito
+220,Perú,Gratuito
+221,México,Gratuito
+222,Argentina,Gratuito
+223,Chile,Gratuito
+224,Colombia,Gratuito
+225,Chile,Gratuito
+226,Colombia,Gratuito
+227,Perú,Gratuito
+228,Argentina,Gratuito
+229,Argentina,Gratuito
+230,México,Gratuito
+231,Argentina,Gratuito
+232,Perú,Gratuito
+233,México,Gratuito
+234,Chile,Gratuito
+235,Argentina,Gratuito
+236,Chile,Gratuito
+237,Chile,Gratuito
+238,Argentina,Gratuito
+239,Colombia,Gratuito
+240,Chile,Gratuito
+241,México,Premium TyCoin Pro
+242,Argentina,Gratuito
+243,México,Gratuito
+244,Chile,Gratuito
+245,Chile,Premium TyCoin Pro
+246,México,Gratuito
+247,Chile,Gratuito
+248,Argentina,Gratuito
+249,Chile,Gratuito
+250,México,Gratuito
+251,México,Premium TyCoin Pro
+252,Argentina,Premium TyCoin Pro
+253,México,Premium TyCoin Pro
+254,Colombia,Gratuito
+255,Chile,Gratuito
+256,México,Premium TyCoin Pro
+257,Chile,Gratuito
+258,México,Premium TyCoin Pro
+259,México,Gratuito
+260,Argentina,Gratuito
+261,Chile,Gratuito
+262,México,Premium TyCoin Pro
+263,Colombia,Gratuito
+264,Perú,Gratuito
+265,Perú,Gratuito
+266,Argentina,Gratuito
+267,Argentina,Gratuito
+268,Colombia,Premium TyCoin Pro
+269,Chile,Gratuito
+270,Argentina,Premium TyCoin Pro
+271,Colombia,Premium TyCoin Pro
+272,México,Gratuito
+273,México,Gratuito
+274,Perú,Gratuito
+275,Argentina,Gratuito
+276,Argentina,Gratuito
+277,Argentina,Premium TyCoin Pro
+278,Chile,Premium TyCoin Pro
+279,México,Premium TyCoin Pro
+280,México,Gratuito
+281,Colombia,Gratuito
+282,Argentina,Premium TyCoin Pro
+283,Chile,Gratuito
+284,Argentina,Gratuito
+285,Argentina,Gratuito
+286,Perú,Gratuito
+287,México,Gratuito
+288,Argentina,Gratuito
+289,Argentina,Gratuito
+290,Argentina,Premium TyCoin Pro
+291,Perú,Premium TyCoin Pro
+292,Colombia,Gratuito
+293,Perú,Premium TyCoin Pro
+294,Colombia,Premium TyCoin Pro
+295,Argentina,Gratuito
+296,Argentina,Gratuito
+297,Perú,Gratuito
+298,Argentina,Gratuito
+299,Colombia,Premium TyCoin Pro
+300,México,Gratuito
+301,Colombia,Gratuito
+302,Perú,Gratuito
+303,México,Gratuito
+304,Perú,Premium TyCoin Pro
+305,Argentina,Gratuito
+306,México,Gratuito
+307,Colombia,Gratuito
+308,Argentina,Gratuito
+309,Colombia,Gratuito
+310,México,Gratuito
+311,Chile,Gratuito
+312,Chile,Gratuito
+313,México,Premium TyCoin Pro
+314,Colombia,Gratuito
+315,Colombia,Gratuito
+316,Chile,Gratuito
+317,Chile,Premium TyCoin Pro
+318,Chile,Gratuito
+319,Perú,Gratuito
+320,Chile,Gratuito
+321,Colombia,Gratuito
+322,México,Premium TyCoin Pro
+323,Chile,Gratuito
+324,Perú,Premium TyCoin Pro
+325,Perú,Premium TyCoin Pro
+326,Colombia,Gratuito
+327,Colombia,Premium TyCoin Pro
+328,México,Gratuito
+329,México,Premium TyCoin Pro
+330,Argentina,Gratuito
+331,Argentina,Gratuito
+332,Colombia,Gratuito
+333,Colombia,Gratuito
+334,Perú,Gratuito
+335,Argentina,Premium TyCoin Pro
+336,Perú,Gratuito
+337,Perú,Gratuito
+338,Colombia,Gratuito
+339,Colombia,Gratuito
+340,Perú,Gratuito
+341,Chile,Premium TyCoin Pro
+342,Colombia,Gratuito
+343,Chile,Gratuito
+344,Argentina,Gratuito
+345,Perú,Gratuito
+346,Colombia,Gratuito
+347,Perú,Premium TyCoin Pro
+348,Perú,Gratuito
+349,México,Premium TyCoin Pro
+350,México,Gratuito
+351,Argentina,Gratuito
+352,México,Premium TyCoin Pro
+353,Colombia,Premium TyCoin Pro
+354,Argentina,Premium TyCoin Pro
+355,Perú,Premium TyCoin Pro
+356,Perú,Premium TyCoin Pro
+357,México,Premium TyCoin Pro
+358,Perú,Gratuito
+359,México,Premium TyCoin Pro
+360,Chile,Gratuito
+361,Perú,Gratuito
+362,Perú,Gratuito
+363,Colombia,Premium TyCoin Pro
+364,Perú,Premium TyCoin Pro
+365,México,Gratuito
+366,Argentina,Premium TyCoin Pro
+367,Argentina,Premium TyCoin Pro
+368,Colombia,Gratuito
+369,México,Gratuito
+370,Chile,Gratuito
+371,Colombia,Premium TyCoin Pro
+372,Chile,Gratuito
+373,Argentina,Premium TyCoin Pro
+374,Colombia,Gratuito
+375,Perú,Premium TyCoin Pro
+376,México,Gratuito
+377,Chile,Premium TyCoin Pro
+378,Chile,Gratuito
+379,Colombia,Gratuito
+380,Colombia,Premium TyCoin Pro
+381,México,Premium TyCoin Pro
+382,Perú,Premium TyCoin Pro
+383,Perú,Gratuito
+384,Colombia,Gratuito
+385,México,Gratuito
+386,México,Gratuito
+387,México,Gratuito
+388,Perú,Premium TyCoin Pro
+389,Perú,Premium TyCoin Pro
+390,México,Premium TyCoin Pro
+391,Chile,Premium TyCoin Pro
+392,México,Premium TyCoin Pro
+393,Colombia,Gratuito
+394,Argentina,Gratuito
+395,Chile,Gratuito
+396,Perú,Premium TyCoin Pro
+397,México,Gratuito
+398,México,Gratuito
+399,Colombia,Gratuito
+400,Colombia,Gratuito
+401,Perú,Gratuito
+402,Chile,Premium TyCoin Pro
+403,Colombia,Gratuito
+404,Perú,Gratuito
+405,Argentina,Premium TyCoin Pro
+406,Argentina,Gratuito
+407,Argentina,Premium TyCoin Pro
+408,México,Gratuito
+409,Perú,Gratuito
+410,México,Gratuito
+411,México,Gratuito
+412,Colombia,Premium TyCoin Pro
+413,Colombia,Gratuito
+414,México,Gratuito
+415,México,Gratuito
+416,Chile,Premium TyCoin Pro
+417,Perú,Premium TyCoin Pro
+418,México,Premium TyCoin Pro
+419,Colombia,Gratuito
+420,Argentina,Gratuito
+421,Perú,Gratuito
+422,Chile,Gratuito
+423,Chile,Premium TyCoin Pro
+424,Argentina,Premium TyCoin Pro
+425,Argentina,Gratuito
+426,México,Gratuito
+427,Perú,Premium TyCoin Pro
+428,Perú,Gratuito
+429,México,Gratuito
+430,Chile,Gratuito
+431,México,Gratuito
+432,Chile,Gratuito
+433,Perú,Gratuito
+434,México,Gratuito
+435,Argentina,Gratuito
+436,México,Gratuito
+437,Argentina,Gratuito
+438,Perú,Premium TyCoin Pro
+439,México,Premium TyCoin Pro
+440,Colombia,Gratuito
+441,Perú,Gratuito
+442,Colombia,Premium TyCoin Pro
+443,México,Gratuito
+444,Argentina,Gratuito
+445,Argentina,Premium TyCoin Pro
+446,Chile,Gratuito
+447,Colombia,Premium TyCoin Pro
+448,Perú,Gratuito
+449,Argentina,Gratuito
+450,Colombia,Gratuito
+451,Perú,Gratuito
+452,Perú,Gratuito
+453,Argentina,Gratuito
+454,México,Premium TyCoin Pro
+455,Argentina,Gratuito
+456,Argentina,Gratuito
+457,México,Premium TyCoin Pro
+458,Chile,Premium TyCoin Pro
+459,Perú,Gratuito
+460,México,Gratuito
+461,Chile,Premium TyCoin Pro
+462,México,Gratuito
+463,Chile,Premium TyCoin Pro
+464,Argentina,Premium TyCoin Pro
+465,México,Premium TyCoin Pro
+466,Perú,Gratuito
+467,México,Gratuito
+468,Argentina,Gratuito
+469,México,Gratuito
+470,Perú,Premium TyCoin Pro
+471,Chile,Gratuito
+472,Perú,Gratuito
+473,Argentina,Gratuito
+474,Argentina,Premium TyCoin Pro
+475,Chile,Gratuito
+476,Chile,Gratuito
+477,Perú,Gratuito
+478,México,Gratuito
+479,Chile,Gratuito
+480,México,Gratuito
+481,Colombia,Gratuito
+482,Perú,Gratuito
+483,Colombia,Gratuito
+484,Chile,Gratuito
+485,Argentina,Gratuito
+486,Colombia,Gratuito
+487,Colombia,Gratuito
+488,Argentina,Gratuito
+489,Chile,Gratuito
+490,Chile,Gratuito
+491,Perú,Gratuito
+492,Perú,Gratuito
+493,Chile,Premium TyCoin Pro
+494,Chile,Gratuito
+495,Colombia,Gratuito
+496,Argentina,Gratuito
+497,México,Gratuito
+498,Colombia,Gratuito
+499,Perú,Premium TyCoin Pro
+500,Argentina,Premium TyCoin Pro
